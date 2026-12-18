@@ -48,3 +48,35 @@ NVIDIA achieved the highest total return, while Coca-Cola experienced the lowest
 - Using Pandas and NumPy to manipulate and analyze historical stock data.
 - Calculating investment returns and annualized volatility.
 - Communicating financial insights through data visualizations.
+
+## How to Run the Program
+
+### 1. Requirements
+- Python installed on your computer.
+- An active internet connection to retrieve historical stock price data from Yahoo Finance.
+
+The program uses the following Python libraries:
+- yfinance – retrieves historical stock price data
+- pandas – organizes and analyzes stock data
+- numpy – performs numerical calculations
+- matplotlib – creates data visualizations
+
+### 2. Install Dependencies
+
+Install the required libraries by running:
+
+```bash
+pip install yfinance pandas numpy matplotlib
+```
+
+### 3. Run the Program
+
+Download or clone this repository, navigate to the project folder, and run:
+
+```bash
+python "Stock Portfolio Analyzer.py"
+```
+
+### 4. Analyze Stocks
+
+Enter stock ticker symbols to compare historical investment returns, cumulative performance, and annualized volatility. The program generates visualizations to help users evaluate the relationship between investment returns and risk.
