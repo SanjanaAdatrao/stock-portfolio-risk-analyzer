@@ -35,10 +35,13 @@ NVIDIA achieved the highest total return, while Coca-Cola experienced the lowest
 ## Project Visualizations
 
 ### Total Returns
-![Total Returns](total-returns-chart.png)
+[View Total Returns Chart](total-returns-chart.pdf)
 
 ### Cumulative Returns
-![Cumulative Returns](cumulative-returns-chart.png)
+[View Cumulative Returns Chart](cumulative-returns-chart.pdf)
+
+### Portfolio Analysis Results
+[View Portfolio Analysis Results](portfolio-analysis-results.pdf)
 
 ## What I Learned
 - Applying Python to financial data analysis.
